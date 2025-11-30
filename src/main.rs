@@ -80,7 +80,7 @@ enum Phase {
     EnginePlaying,
 }
 
-/// Map a "engine plays this side" boolean to a PlayerKind.
+/// Map an "engine plays this side" boolean to a PlayerKind.
 const PLAYER_FOR_ENGINE_FLAG: [PlayerKind; 2] = [PlayerKind::Human, PlayerKind::Engine];
 
 fn engine_to_board(engine_board: engine::Board) -> BoardView {
